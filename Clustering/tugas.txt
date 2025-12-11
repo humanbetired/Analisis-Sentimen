@@ -1,0 +1,39 @@
+TUGAS PEMROSESAN TEKS TEORI
+
+buat folder clustering
+k-means dna topic modeling
+IPYNB. 1 FILE SAJA
+
+
+++++++++++++++++++++++++++++++++++++
+
+Mini Project foldee mini project
+cari tema kalian dulu!
+contoh
+membandingkan aplikasi transportasi di indonesia
+membandingkan cafe mana si yg paling enak di jalan magelang
+
+scraping ulang 5000 data
+atau masing masing 2000
+
+Preprocesing
+STOPWORD
+STEMMING
+NORMALISASI KATA TYPO, KATA GAUL, KATA HURUF DOUBLE (ASIKKK).
+HAPUS 3 HURUF.
+HAPUS NON ASC-II
+HAPUS ANGKA
+HAPUS TANDA BACA, PUNCTUATION.
+
+Visualisasi WORDCLOUD.
+
+Pelabelan Bebas.
+
+SENTIMEN POSITIF, NEGATIF, NETRAL
+
+VISUALISAAIKAN KE 3 NYA
+WORDCLOUD
+DAN N-GRAM 4 VISUALISASIKAN DENGAN BAR CHART
+VISUALISASIKAN JUMLAH SENTIMEN NYA
+
+KALIAN SIMPULKAN SENDIRI BUAT KEDALAM PPT
